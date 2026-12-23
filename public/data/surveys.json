@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:46:13.027Z",
+  "generatedAt": "2026-12-23T22:37:05.051Z",
   "source": "csvPublic",
   "points": [
     {
@@ -23142,6 +23142,257 @@
       "pointId": 9,
       "name": "點位9",
       "surveys": [
+        {
+          "date": "2026-12-22",
+          "submittedAt": "2026-12-22T17:13:56+08:00",
+          "surveyor": "明堂, 中亞",
+          "recorder": "明堂",
+          "sections": [
+            {
+              "title": "基本資訊",
+              "fields": [
+                {
+                  "label": "天候狀況",
+                  "value": "晴"
+                },
+                {
+                  "label": "潮汐",
+                  "value": "乾潮 (包含乾潮後 1 小時)"
+                },
+                {
+                  "label": "點位調查時間",
+                  "value": "下午 1:30:00"
+                }
+              ]
+            },
+            {
+              "title": "Ａ樣框覆蓋率",
+              "fields": [
+                {
+                  "label": "【海草+海藻】總覆蓋率 [海草]",
+                  "value": "70%"
+                },
+                {
+                  "label": "【海草+海藻】總覆蓋率 [海藻]",
+                  "value": "10%"
+                },
+                {
+                  "label": "【海草】物種覆蓋率 [卵葉鹽草]",
+                  "value": "20%"
+                },
+                {
+                  "label": "【海草】物種覆蓋率 [單脈/線葉二藥草]",
+                  "value": "50%, 普通"
+                },
+                {
+                  "label": "《海藻》物種覆蓋率 [紅藻門 / 龍鬚菜]",
+                  "value": "0%"
+                },
+                {
+                  "label": "《海藻》物種覆蓋率 [綠藻門 / 軟絲藻]",
+                  "value": "10%"
+                }
+              ]
+            },
+            {
+              "title": "Ｂ樣框覆蓋率",
+              "fields": [
+                {
+                  "label": "【海草+海藻】總覆蓋率 [海草]",
+                  "value": "80%"
+                },
+                {
+                  "label": "【海草+海藻】總覆蓋率 [海藻]",
+                  "value": "0%"
+                },
+                {
+                  "label": "【海草】物種覆蓋率 [卵葉鹽草]",
+                  "value": "30%"
+                },
+                {
+                  "label": "【海草】物種覆蓋率 [單脈/線葉二藥草]",
+                  "value": "50%"
+                },
+                {
+                  "label": "《海藻》物種覆蓋率 [紅藻門 / 龍鬚菜]",
+                  "value": "0%"
+                },
+                {
+                  "label": "《海藻》物種覆蓋率 [綠藻門 / 軟絲藻]",
+                  "value": "0%"
+                }
+              ]
+            },
+            {
+              "title": "Ｃ樣框覆蓋率",
+              "fields": [
+                {
+                  "label": "【海草+海藻】總覆蓋率 [海草]",
+                  "value": "10%"
+                },
+                {
+                  "label": "【海草+海藻】總覆蓋率 [海藻]",
+                  "value": "10%"
+                },
+                {
+                  "label": "【海草】物種覆蓋率 [卵葉鹽草]",
+                  "value": "10%, 差"
+                },
+                {
+                  "label": "【海草】物種覆蓋率 [單脈/線葉二藥草]",
+                  "value": "0%"
+                },
+                {
+                  "label": "《海藻》物種覆蓋率 [紅藻門 / 龍鬚菜]",
+                  "value": "0%"
+                },
+                {
+                  "label": "《海藻》物種覆蓋率 [綠藻門 / 軟絲藻]",
+                  "value": "10%, 差"
+                }
+              ]
+            },
+            {
+              "title": "整體觀察",
+              "fields": [
+                {
+                  "label": "本點位的整體觀察",
+                  "value": "無"
+                }
+              ]
+            },
+            {
+              "title": "水質",
+              "fields": [
+                {
+                  "label": "1.水溫",
+                  "value": "18"
+                },
+                {
+                  "label": "2.鹽度",
+                  "value": "42"
+                },
+                {
+                  "label": "3.pH",
+                  "value": "7.2 - 7.6"
+                },
+                {
+                  "label": "4.亞硝酸鹽（NO₂⁻）",
+                  "value": "0 - 1"
+                },
+                {
+                  "label": "5.硝酸鹽（NO₃⁻）",
+                  "value": "0 - 10"
+                },
+                {
+                  "label": "6.氨氮（NH4/NH₃）",
+                  "value": "0 - 0.5"
+                },
+                {
+                  "label": "水質狀況說明（異常、異味、顏色、漂浮物等）",
+                  "value": "清澈"
+                }
+              ]
+            },
+            {
+              "title": "植株與物候",
+              "fields": [
+                {
+                  "label": "株數 - 卵葉鹽草",
+                  "value": "31"
+                },
+                {
+                  "label": "株數 - 線葉二藥草",
+                  "value": "0"
+                },
+                {
+                  "label": "卵葉 - 葉長 (庇護高度 cm)",
+                  "value": "4.4"
+                },
+                {
+                  "label": "線葉 - 葉長 (庇護高度 cm)",
+                  "value": "0"
+                },
+                {
+                  "label": "物候階段觀察、記錄",
+                  "value": "新芽生長"
+                }
+              ]
+            }
+          ],
+          "photoGroups": [
+            {
+              "label": "Ａ樣框照片",
+              "photos": [
+                {
+                  "fileId": "1b7mOeYyVE0uj-t4AgkbY4uWdUWQJ8kfT",
+                  "thumb": "assets/photos/1b7mOeYyVE0uj-t4AgkbY4uWdUWQJ8kfT.webp",
+                  "full": "assets/photos/1b7mOeYyVE0uj-t4AgkbY4uWdUWQJ8kfT.webp"
+                },
+                {
+                  "fileId": "1AktmEWZKJOnpp3x9VmCfnVs6ARmz6BMg",
+                  "thumb": "assets/photos/1AktmEWZKJOnpp3x9VmCfnVs6ARmz6BMg.webp",
+                  "full": "assets/photos/1AktmEWZKJOnpp3x9VmCfnVs6ARmz6BMg.webp"
+                }
+              ]
+            },
+            {
+              "label": "Ｂ樣框照片",
+              "photos": [
+                {
+                  "fileId": "19Hog6TErzbFy15o7NQB8bKlbCfkJ7xXV",
+                  "thumb": "assets/photos/19Hog6TErzbFy15o7NQB8bKlbCfkJ7xXV.webp",
+                  "full": "assets/photos/19Hog6TErzbFy15o7NQB8bKlbCfkJ7xXV.webp"
+                },
+                {
+                  "fileId": "1DNZuGxO6QD4cUiM1Rdu0bNK-xFPTi80D",
+                  "thumb": "assets/photos/1DNZuGxO6QD4cUiM1Rdu0bNK-xFPTi80D.webp",
+                  "full": "assets/photos/1DNZuGxO6QD4cUiM1Rdu0bNK-xFPTi80D.webp"
+                }
+              ]
+            },
+            {
+              "label": "Ｃ樣框照片",
+              "photos": [
+                {
+                  "fileId": "1SftIhk4CtQ4wckVkdyKaH0MXYrHmGbhu",
+                  "thumb": "assets/photos/1SftIhk4CtQ4wckVkdyKaH0MXYrHmGbhu.webp",
+                  "full": "assets/photos/1SftIhk4CtQ4wckVkdyKaH0MXYrHmGbhu.webp"
+                },
+                {
+                  "fileId": "1PXdGMpE87Posdh3WfXoc_2ocoxW9XAIV",
+                  "thumb": "assets/photos/1PXdGMpE87Posdh3WfXoc_2ocoxW9XAIV.webp",
+                  "full": "assets/photos/1PXdGMpE87Posdh3WfXoc_2ocoxW9XAIV.webp"
+                }
+              ]
+            },
+            {
+              "label": "水質照片",
+              "photos": [
+                {
+                  "fileId": "1e3HKahqYnKUthX4V9BvHFbrmiU8wn7aF",
+                  "thumb": "assets/photos/1e3HKahqYnKUthX4V9BvHFbrmiU8wn7aF.webp",
+                  "full": "assets/photos/1e3HKahqYnKUthX4V9BvHFbrmiU8wn7aF.webp"
+                }
+              ]
+            },
+            {
+              "label": "樣本照片",
+              "photos": [
+                {
+                  "fileId": "1T3kziwaUPcjXoZr0OegFHIjXNCQNvX5c",
+                  "thumb": "assets/photos/1T3kziwaUPcjXoZr0OegFHIjXNCQNvX5c.webp",
+                  "full": "assets/photos/1T3kziwaUPcjXoZr0OegFHIjXNCQNvX5c.webp"
+                },
+                {
+                  "fileId": "1JenlnjzhUm-1gj837X0y7JABiTCXSXw8",
+                  "thumb": "assets/photos/1JenlnjzhUm-1gj837X0y7JABiTCXSXw8.webp",
+                  "full": "assets/photos/1JenlnjzhUm-1gj837X0y7JABiTCXSXw8.webp"
+                }
+              ]
+            }
+          ]
+        },
         {
           "date": "2026-11-16",
           "submittedAt": "2026-11-16T13:02:57+08:00",
